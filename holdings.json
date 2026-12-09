@@ -1,8 +1,8 @@
 {
     "cash_sek": 0.0,
     "stock_positions": {
-        "SKA-B.ST": 1,
         "ASSA-B.ST": 1,
+        "SKA-B.ST": 1,
         "HEXA-B.ST": 4,
         "MOWI.OL": 1
     },
