@@ -1,13 +1,10 @@
 {
-    "cash_sek": 0.0,
+    "cash_sek": 538.1902855955943,
     "stock_positions": {
         "MOWI.OL": 1,
-        "SKA-B.ST": 1,
         "ASSA-B.ST": 1,
-        "HEXA-B.ST": 4
+        "SKA-B.ST": 1,
+        "TELIA.ST": 9
     },
-    "markets_position": {
-        "type": "KÖP MINI L OMX AVA (Hävstång ~2x-4x)",
-        "value_sek": 1000.0
-    }
+    "markets_position": null
 }
