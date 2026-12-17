@@ -1,10 +1,10 @@
 {
-    "cash_sek": 374.9224137459594,
+    "cash_sek": 348.3869193109492,
     "stock_positions": {
-        "ERIC-B.ST": 3,
-        "TELIA.ST": 6,
-        "MOWI.OL": 1,
-        "SKA-B.ST": 1
+        "TELIA.ST": 5,
+        "ERIC-B.ST": 2,
+        "ORSTED.CO": 1,
+        "TEL.OL": 2
     },
     "markets_position": null
 }
